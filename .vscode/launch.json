@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run CLI (file)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/movie_recommender1/cli.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run CLI (module)",
+      "type": "python",
+      "request": "launch",
+      "module": "movie_recommender1.cli",
+      "console": "integratedTerminal",
+      "env": { "PYTHONPATH": "src" }
+    }
+  ]
+}
